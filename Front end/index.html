@@ -25,20 +25,15 @@
             /Img>
         <Article>
             <P>
-                OLã , me chamo Paulo e estou aprendendo HtML
+                OLá , me chamo Paulo e estou aprendendo HtML
             </P>
         </Article>
         <aside>
             <h3>Habilidades </h3>
             <ul>
-                <li>HTML
-                </li>
-                <li>
-                    CSS
-                </li>
-                <li>
-                    JavaScript
-                </li>
+                <li>HTML </li>
+                <li> CSS </li>
+                <li> JavaScript </li>
             </ul>
         </aside>
     </Section>
@@ -46,6 +41,39 @@
         <h2>
             Projetos
         </h2>
+    <Section id="habilidades">
+        <H2>Habilidades e tecnologias</H2>
+        <Table>
+
+            <thead>
+                <tr>
+                    <th>Tecnologia</th>
+                    <th>Nível</th>
+                    <th>Descrição</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>Html</th>
+                    <th>Aprendiz</th>
+                    <th>Capaz de contruir estruturas de paginas web responsivas e semanticas.</th>
+                </tr>
+                <tr>
+                    <th>CSS</th>
+                    <th>Intermediario</th>
+                    <th>Experiencia com grid, flexbox e animações CSS.</th>
+                </tr>
+
+                <tr>
+                    <th>JavaScript</th>
+                    <th>Basico</th>
+                    <th>Desenvolvimento de scripts em conformidade coma necessidade do cliente.</th>
+                </tr>
+            </tbody>
+                    </Table>
+    </Section>
+
+    </Section>
         <Article>
             <h3>
                 Portifolio
@@ -55,7 +83,7 @@
             </p>
         </Article>
     </section>
-    <Footer>
+    <footer>
         <p>
             não copiar
         </p>
@@ -63,11 +91,35 @@
             <h2>contatos</h2>
             <p>precisa de ajuda?entre em contato</p>
             <address>
-                Email: <a href="mailto:paulohquadros23@gmail.com"> paulohquadros23 <br>
-                Telefone: <a href="+5548988385982"> (48)988385982 <br>
+                Email: <a href="mailto:paulohquadros23@gmail.com"> paulohquadros23</a> <br>
+                Telefone: <a href="+5548988385982"> (48)988385982 </a>
             </address>
+            <form action="">
+                <label for="nome"> nome: </Label>
+                <input type="text" id="nome" name="nome" required> <br>
+                
+                <label for="email"> Email: </Label>
+                <input type="email" id="email" name="email" required> <br>
+
+                <label for="telefone"> Telefone: </Label>
+                <input type="tel" id="telefone" name="telefone"> <br>
+
+                <label for="assunto"> Assunto: </Label>
+                <select name="assunto" id="assunto">
+                    <option value="orcamento">Orçamento: </option>
+                    <option value="duvida">Duvida: </option>
+                    <option value="outro">Outro:</option>
+                 </select>
+                <label for="mensagem">Mensagem:</label>
+                <textarea name="mensagem" id="mensagem" col="30" rows="10" required></textarea>
+                <input type="checkbox" id="inscricao" name="inscricao">
+                <label for="inscricao"> Gostaria de receber noticias? se inscreva no newsletter.</label>
+                <br>
+                <input type="submit" value="enviar mensagem"
+
+            </form>
         </Section>
-    </Footer>
+    </footer>
 </body>
 
 </html>
